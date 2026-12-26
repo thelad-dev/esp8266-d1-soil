@@ -89,3 +89,9 @@ pio device monitor          # Serial-Log (115200)
 - **Trocken** = hoher ADC-Wert (Sonde in Luft)
 - **Nass** = niedriger ADC-Wert (nur Sonde in Wasser)
 - Werte werden im EEPROM gespeichert und überleben Neustarts
+
+## License
+
+Copyright 2026 thelad-dev. Licensed under the Apache License 2.0, see [LICENSE](LICENSE).
+
+`lib/ImprovWiFiSoil` ist eine angepasste Fassung der [Improv-WiFi-Library](https://github.com/jnthas/Improv-WiFi-Library) und bleibt unter der MIT-Lizenz, siehe [lib/ImprovWiFiSoil/LICENSE](lib/ImprovWiFiSoil/LICENSE).
